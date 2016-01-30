@@ -1,5 +1,3 @@
-### Usage ###
-
 To generate documentation of your module, simply import your module in a PowerShell command shell and run this script.
 
 Example :
