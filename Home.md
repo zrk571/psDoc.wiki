@@ -1,3 +1,3 @@
 Welcome to the psDoc wiki!
 
-Browse the right menu
+Browse pages by clicking links displayed on the right menu
